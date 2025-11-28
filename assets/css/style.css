@@ -1,0 +1,893 @@
+@font-face {
+    font-family: 'Montaga-Regular';
+    src: url(../fonts/Montaga-Regular.ttf);
+}
+
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+}
+
+ul,
+li {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+button {
+    padding: 0;
+}
+
+p {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'Montaga-Regular';
+    color: #fff;
+}
+
+/*--------------------------------------*/
+
+body {
+    font-family: 'Montaga-Regular';
+    color: #fff;
+    font-size: 30px;
+    width: auto;
+    overflow-x: hidden;
+    background: #9d9d9d;
+}
+
+/*-----------------------------------------------------------------------*/
+.wrapper {
+    min-height: 100%;
+    overflow: hidden;
+}
+
+/*---------1cтраница-----------------------------*/
+.header {
+    background-image: url(../img/image\ 30.jpg);
+    height: 810px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.button {
+    border-radius: 50px;
+    background: #d9d9d9;
+    padding: 4px 28px;
+    border: none;
+}
+
+.btn__text {
+    color: black;
+}
+
+.link {
+    font-size: 30px;
+}
+
+.link:hover {
+    color: rgba(155, 56, 221, 0.95);
+    transition: color 0.3s;
+}
+
+.menu {
+    display: flex;
+    gap: 45px;
+}
+
+.logo {
+    font-size: 60px;
+}
+
+.header__menu {
+    max-width: 1340px;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 25px 0;
+}
+
+.content1 {
+    margin: 75px auto;
+    display: grid;
+    gap: 35px;
+    max-width: 1340px;
+}
+
+.txt {
+    font-size: 40px;
+}
+
+.content2 {
+    margin: 0 auto;
+}
+
+.list__film {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    transition: all 0.3s ease;
+}
+
+.film {
+    width: 281px;
+    height: 373px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.slider__wrapper {
+    display: flex;
+    gap: 40px;
+    max-width: 1340px;
+    align-items: center;
+}
+
+.slider-container {
+    max-width: 1200px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+}
+
+.nav-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease;
+    gap: 80px;
+}
+
+
+.slide-img {
+    width: 352px;
+    height: 198px;
+}
+
+
+.slide:nth-child(1) .slide-img {
+    background-image: url(../img/image\ 22.jpg);
+}
+
+.slide:nth-child(2) .slide-img {
+    background-image: url(../img/image\ 21.jpg);
+}
+
+.slide:nth-child(3) .slide-img {
+    background-image: url(../img/image\ 23.jpg);
+}
+
+.slide:nth-child(4) .slide-img {
+    background-image: url(../img/image\ 22.jpg);
+}
+
+.slide:nth-child(5) .slide-img {
+    background-image: url(../img/image\ 21.jpg);
+}
+
+.slide:nth-child(6) .slide-img {
+    background-image: url(../img/image\ 23.jpg);
+}
+
+.img1 {
+    background-image: url(../img/Rectangle\ 93.jpg);
+}
+
+.img2 {
+    background-image: url(../img/Rectangle\ 95.jpg);
+}
+
+.img3 {
+    background-image: url(../img/Rectangle\ 94.jpg);
+}
+
+.img4 {
+    background-image: url(../img/Rectangle\ 96.jpg);
+}
+
+.img5 {
+    background-image: url(../img/Rectangle\ 97.jpg);
+}
+
+.img6 {
+    background-image: url(../img/Rectangle\ 100.jpg);
+}
+
+.img7 {
+    background-image: url(../img/Rectangle\ 98.jpg);
+}
+
+.img8 {
+    background-image: url(../img/Rectangle\ 99.jpg);
+}
+
+.img9 {
+    background-image: url(../img/Rectangle\ 101.jpg);
+}
+
+.img10 {
+    background-image: url(../img/Rectangle\ 104.jpg);
+}
+
+.img11 {
+    background-image: url(../img/Rectangle\ 102.jpg);
+}
+
+.img12 {
+    background-image: url(../img/Rectangle\ 103.jpg);
+}
+
+.footer {
+    max-width: 1340px;
+    margin: 30px auto 65px;
+    display: grid;
+    gap: 20px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.btn__footer {
+    padding: 22px 60px;
+    background: rgba(155, 56, 221, 0.95);
+    border-radius: 50px;
+    border: none;
+    font-size: 30px;
+    font-family: 'Montaga-Regular';
+    color: #fff
+}
+
+/*---------2cтраница-----------------------------*/
+._movies {
+    background-image: url(../img/image\ 25.jpg);
+}
+
+.content2__movies {
+    max-width: 1340px;
+    display: grid;
+    margin: 0 auto;
+    gap: 25px;
+}
+
+.txt__star {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.txt__movies {
+    font-size: 35px;
+}
+
+.star {
+    display: flex;
+    gap: 3px;
+}
+
+.movie__description {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.img__movie {
+    border-radius: 40px;
+    width: 674px;
+    height: 379px;
+    background-size: cover;
+    background-image: url(../img/image\ 29.jpg);
+}
+
+.description {
+    display: grid;
+    max-width: 608px;
+    gap: 25px;
+}
+
+.title {
+    font-size: 35px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.small__text {
+    font-size: 28px;
+}
+
+.txt__films {
+    font-size: 25px;
+    color: rgba(155, 56, 221, 0.95);
+}
+
+.arrow__txt {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.content3__movies {
+    display: grid;
+    max-width: 1340px;
+    margin: 45px auto 75px;
+    gap: 20px;
+}
+
+.img__actors {
+    background-image: url(../img/2025-09-30_12-48-08\ 1.jpg);
+    width: 775px;
+    height: 272px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.line {
+    border: 1px solid #fff;
+    width: 100%;
+    height: 0px;
+}
+
+._m75 {
+    margin: 75px 0 0;
+}
+
+/*---------3cтраница-----------------------------*/
+.img__serials {
+    background-image: url(../img/image\ 30\ \(1\).jpg);
+}
+
+.img__actors-serial {
+    width: 1261px;
+    height: 247px;
+    background-image: url(../img/2025-09-30_13-19-40\ 1.jpg);
+}
+
+._serials {
+    background-image: url(../img/image\ 19.jpg);
+}
+
+/*---------4cтраница-----------------------------*/
+._profile {
+    background-image: none;
+    height: auto;
+}
+
+.img__profile {
+    width: 285px;
+    height: 299px;
+    background-size: cover;
+    background-image: url(../img/image\ 34.svg);
+}
+
+.text__profile {
+    margin: 25px 0 50px;
+    display: grid;
+    gap: 18px;
+}
+
+.color-black {
+    color: #000;
+}
+
+.content__profile {
+    display: flex;
+    gap: 20px;
+    max-width: 1340px;
+    margin: 100px auto 60px;
+}
+
+/*---------5cтраница-----------------------------*/
+.content__subscription {
+    margin: 10px auto 60px;
+    max-width: 1340px;
+    display: grid;
+    gap: 50px;
+}
+
+.list__subscription {
+    display: flex;
+    gap: 170px;
+    justify-content: center;
+}
+
+.subscription {
+    background: #d9d9d9;
+    padding: 25px 30px;
+    gap: 25px;
+    display: grid;
+}
+
+.txt__subscription {
+    font-size: 33px;
+}
+
+.icon {
+    width: 69px;
+    height: 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(../img/image\ 38.svg);
+}
+
+.txt__icon {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.link.selected {
+    color: rgba(155, 56, 221, 0.95);
+}
+
+._icon2 {
+    width: 57px;
+    height: 38px;
+    background-image: url(../img/image\ 37.svg);
+}
+
+.text {
+    font-size: 30px;
+}
+
+.violet {
+    color: rgba(155, 56, 221, 0.95);
+}
+
+.center {
+    text-align: center;
+}
+
+.page-index .link[href="index.html"],
+.page-movies .link[href="movies.html"],
+.page-serials .link[href="serials.html"],
+.page-profile .link[href="profile.html"] {
+    color: rgba(155, 56, 221, 0.95);
+}
+
+.movies-toggle {
+    display: none;
+    margin-bottom: 15px;
+}
+
+.toggle-btn {
+    width: 100%;
+    padding: 12px 20px;
+    background: rgba(155, 56, 221, 0.95);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+    background: rgba(155, 56, 221, 0.95);
+    transform: translateY(-2px);
+}
+
+.arrow {
+    transition: transform 0.3s ease;
+}
+
+.arrow.rotated {
+    transform: rotate(180deg);
+}
+
+.film:hover {
+    transform: translateY(-5px);
+}
+
+.menu-links {
+    display: flex;
+    gap: 30px;
+    transition: all 0.3s ease;
+}
+
+.star__small {
+    display: none;
+}
+
+.txt10 {
+    font-size: 30px;
+}
+
+/* бургер-меню */
+.burger-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    cursor: pointer;
+    position: relative;
+    z-index: 1000;
+}
+
+.burger-menu span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: white;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.burger-menu.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+
+.burger-menu.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger-menu.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* адаптация */
+@media (max-width: 1340px) {
+    .slider-container {
+        width: 100%;
+        max-width: 1340px;
+    }
+
+    .header__menu {
+        margin: 0 20px;
+    }
+
+    .content1 {
+        margin: 75px 20px;
+    }
+
+    .content2__movies {
+        margin: 0 20px;
+    }
+
+    .header {
+        height: 600px;
+    }
+
+    .footer {
+        margin: 30px 20px 65px;
+    }
+}
+
+@media (max-width: 1140px) {
+    .movie__description {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .list__subscription {
+        gap: 100px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .slider-container {
+        height: 180px;
+    }
+
+    .slide {
+        width: calc(100% / 3);
+        height: 130px;
+        padding: 0 12px;
+    }
+
+    .header {
+        height: 450px;
+    }
+
+    .logo {
+        font-size: 35px;
+    }
+
+    .list__subscription {
+        gap: 60px;
+    }
+}
+
+@media (min-width: 861px) {
+    .menu-links {
+        display: flex !important;
+    }
+}
+
+@media (max-width: 860px) {
+    .button {
+        display: none;
+    }
+
+    .burger-menu {
+        display: flex;
+    }
+
+    .menu-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 250px;
+        height: 100vh;
+        background: #2d2d2d;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        padding-top: 80px;
+        gap: 20px;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
+        z-index: 999;
+        transition: right 0.3s ease;
+    }
+
+    .list__subscription {
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .menu-links.active {
+        right: 0;
+    }
+
+    .link {
+        width: 80%;
+        text-align: center;
+        padding: 15px;
+        font-size: 18px;
+        border-bottom: 1px solid #404040;
+    }
+
+    .menu-links.active::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: -1;
+    }
+
+    .content__profile {
+        margin: 100px 20px 60px;
+    }
+
+    .subscription {
+        width: -webkit-fill-available;
+        padding: 12px 15px;
+    }
+
+    .icon {
+        width: 48px;
+        height: 27px;
+    }
+
+    ._icon2 {
+        width: 28px;
+        height: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .star {
+        display: none;
+    }
+
+    .star__small {
+        display: flex;
+        gap: 3px;
+    }
+
+    .movie__description {
+        margin-bottom: 30px;
+    }
+
+    .content3__movies {
+        display: none;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .slider-container {
+        height: 700px;
+    }
+
+    .slider {
+        flex-direction: column;
+        padding-top: 50px;
+    }
+
+    .slide {
+        width: 100%;
+        height: 150px;
+        margin-bottom: 0;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-btn {
+        width: 28px;
+        height: 28px;
+    }
+
+    .movies-toggle {
+        display: block;
+    }
+
+    .list__film {
+        display: none;
+    }
+
+    .list__film.show {
+        display: flex;
+        justify-content: center;
+    }
+
+    .header {
+        height: 400px;
+    }
+
+    .txt {
+        font-size: 25px;
+    }
+
+    .img__movie {
+        width: 461px;
+        height: 305px;
+    }
+
+    .img__profile {
+        width: 182px;
+        height: 186px;
+    }
+
+    .txt__movies {
+        font-size: 25px;
+    }
+
+    .txt10 {
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .slider-container {
+        height: 450px;
+    }
+
+    .slide {
+        height: 130px;
+        padding: 0 10px;
+    }
+
+
+    .nav-btn {
+        width: 26px;
+        height: 26px;
+        font-size: 0.8rem;
+    }
+
+    .header {
+        height: 300px;
+    }
+
+    .txt {
+        font-size: 15px;
+    }
+
+    .text {
+        font-size: 15px;
+    }
+
+    .info {
+        font-size: 10px;
+    }
+
+    .btn__footer {
+        font-size: 8px;
+        padding: 6px 14px
+    }
+
+    .txt__movies {
+        font-size: 15px;
+    }
+
+    .small__text {
+        font-size: 10px;
+    }
+
+    .txt__films {
+        font-size: 10px;
+    }
+
+    .title {
+        font-size: 15px;
+        text-align: left;
+        margin: 0;
+    }
+
+    .description {
+        gap: 8px;
+    }
+
+    .img__movie {
+        width: 311px;
+        height: 175px;
+    }
+
+    .img__profile {
+        width: 82px;
+        height: 86px;
+    }
+
+    .text__profile {
+        gap: 5px;
+        margin: 5px 0;
+    }
+
+    .txt10 {
+        font-size: 10px;
+    }
+
+    .content__profile {
+        margin: 40px 20px;
+    }
+
+    .txt__subscription {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 320px) {
+
+    .nav-btn {
+        width: 24px;
+        height: 24px;
+        font-size: 0.7rem;
+    }
+}
